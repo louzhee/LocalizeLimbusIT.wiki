@@ -1,4 +1,3 @@
-## Stato Traduzione Storia
 - [x] Selva Oscura
 - [x] Canto 1
 - [x] Canto 2
