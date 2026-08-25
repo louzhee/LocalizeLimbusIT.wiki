@@ -9,6 +9,3 @@ Apri Steam, clicca su Limbus Company e clicca sull'icona dell'ingranaggio a dest
 Vai su `Gestisci` > `Sfoglia i file locali`. Apri la cartella `LimbusCompany_Data`. 
 
 Se non è presente una cartella chiamata `Lang`, creala (importante, la L **deve** essere maiuscola). Apri la cartella ed estrai lì il contenuto dello zip (cartella `Italiano` e `config.json`). Ora puoi lanciare Limbus Company direttamente da Steam.
-
-
-### Per qualsiasi problema durante l'installazione potete contattarci sul nostro server Discord!
