@@ -5,7 +5,7 @@
 _**Traduzione&Localizzazione Italiana per Limbus Company**_
 </div>
 
-### Crediti:
+### Crediti
 * flowerssummerr - *Capo progetto, produzione, supervisione, traduzione storia, playtester*
 * koilakarpakoi - *Identità&E.G.O e grafica*
 * ghosty - *Traduzione Eventi a Scelta Dungeon Specchio, traduzione Registri Osservazione Anormalità*
