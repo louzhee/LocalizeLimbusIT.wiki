@@ -14,5 +14,5 @@ _**Traduzione&Localizzazione Italiana per Limbus Company**_
 * luigi - *Community Manager, playtester*
 * carols - *Traduzione Doni E.G.O, traduzione Eventi a Scelta Dungeon Specchio, traduzione Registri Osservazione Anormalità*
 * simerott - *Traduzione Appunti di Dante*
-* chiara firever - *Traduzione storia, Traduzione Storie Legame, Traduzione frasi E.G.O&Identità*
+* chiara firever - *traduzione storia, traduzione Storie Legame, traduzione frasi E.G.O&Identità*
 
